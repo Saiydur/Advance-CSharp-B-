@@ -3,4 +3,5 @@
 **/obj
 **/*.user
 **/Logs/*
-**/.vscode
+config.bat
+node_modules
